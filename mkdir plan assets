@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio RTCC-O</title>
+
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background: #222;
+      color: white;
+      padding: 1rem;
+    }
+
+    nav {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    nav h1 {
+      font-size: 1.3rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00adb5;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: linear-gradient(135deg, #00adb5, #007b83);
+      color: white;
+    }
+
+    /* MAIN LAYOUT (FIX penting) */
+    main {
+      display: block;
+    }
+
+    /* SECTION */
+    section {
+      padding: 1.5rem;
+      margin: 1rem;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+    }
+
+    figure img {
+      width: 100%;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    figcaption {
+      font-size: 0.85rem;
+      color: #666;
+      text-align: center;
+      margin-top: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #222;
+      color: white;
+      margin-top: 1rem;
+    }
+
+    /* TABLET */
+    @media (min-width: 768px) {
+      nav {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+
+      nav ul {
+        flex-direction: row;
+      }
+
+      main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        padding: 1rem;
+      }
+
+      .hero {
+        grid-column: 1 / -1;
+      }
+
+      section {
+        margin: 0;
+      }
+    }
+
+    /* DESKTOP */
+    @media (min-width: 1024px) {
+      main {
+        max-width: 1100px;
+        margin: auto;
+      }
+    }
+  </style>
+
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>RTCC-O Project</h1>
+    <ul>
+      <li><a href="#brainstorm">Brainstorm</a></li>
+      <li><a href="#details">Details</a></li>
+      <li><a href="#execution">Execution</a></li>
+      <li><a href="#results">Results</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Solusi Penjualan Online Modern</h2>
+    <p>Membantu UMKM dan bisnis digital berkembang lebih cepat</p>
+  </section>
+
+  <!-- BRAINSTORM -->
+  <section id="brainstorm">
+    <h2>Brainstorm</h2>
+    <p><strong>Ide:</strong> Website penjualan online untuk produk digital & fisik.</p>
+    <ul>
+      <li>Target: Anak muda & UMKM</li>
+      <li>Fitur: katalog, keranjang, checkout</li>
+      <li>UI: minimalis & mobile-friendly</li>
+      <li>Problem: UMKM belum go digital</li>
+      <li>Solusi: platform sederhana & mudah digunakan</li>
+    </ul>
+  </section>
+
+  <!-- DETAILS -->
+  <section id="details">
+    <h2>Project Details</h2>
+    <p><strong>Nama:</strong> RTCC-O (Real Time Commerce Online)</p>
+    <p><strong>Tujuan:</strong> Mempermudah penjualan online</p>
+    <ul>
+      <li>HTML5 Semantic</li>
+      <li>CSS3 Responsive</li>
+    </ul>
+  </section>
+
+  <!-- EXECUTION -->
+  <section id="execution">
+    <h2>Execution</h2>
+    <ol>
+      <li>Riset kebutuhan user</li>
+      <li>Wireframe design</li>
+      <li>Struktur HTML</li>
+      <li>Styling CSS</li>
+      <li>Testing responsive</li>
+      <li>Optimasi UI/UX</li>
+    </ol>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results">
+    <h2>Final Results</h2>
+    <ul>
+      <li>Website responsif</li>
+      <li>Tampilan modern</li>
+      <li>User-friendly</li>
+    </ul>
+
+    <figure>
+      <img src="minibootcamp.png" alt="Screenshot Website">
+      <figcaption>Tampilan akhir website</figcaption>
+    </figure>
+
+    <p><strong>Reflection:</strong></p>
+    <p>Project ini menunjukkan pentingnya desain sederhana, cepat, dan mobile-friendly dalam meningkatkan pengalaman pengguna.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 RTCC-O Portfolio</p>
+</footer>
+
+</body>
+</html>
